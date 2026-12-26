@@ -1,0 +1,23 @@
+id,complaint,category
+1,I was charged twice this month,Billing
+2,Internet is very slow today,Network
+3,My order has not been delivered,Delivery
+4,I cannot log in to my account,Login
+5,My refund has not arrived,Billing
+6,My connection keeps dropping,Network
+7,The parcel arrived late,Delivery
+8,I forgot my password,Login
+9,The bill amount is wrong,Billing
+10,There is no signal at home,Network
+11,I received the wrong item,Delivery
+12,The OTP is not coming,Login
+13,Payment failed but money was deducted,Billing
+14,WiFi has stopped working,Network
+15,The package was damaged,Delivery
+16,My account is locked,Login
+17,I need a copy of my invoice,Billing
+18,Calls are disconnecting on this network,Network
+19,Delivery status is not updating,Delivery
+20,The app logs me out again and again,Login
+21,I want to speak to a manager,Other
+22,Please change my address,Other
